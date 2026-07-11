@@ -1,0 +1,43 @@
+==================================================
+LAPORAN ANALISIS KOS MEE CELUP WARISAN
+Tarikh Penjanaan: 11/7/2026
+==================================================
+
+1. KAD KOS PIAWAI SEUNIT
+- Harga Jualan Piawai: RM 7.50
+- Kos Bahan Mentah Piawai: RM 2.65
+- Kos Buruh Langsung Piawai: RM 0.80
+- Kos Overhead Piawai: RM 1.23
+- Jumlah Kos Piawai Seunit: RM 4.68
+- Untung Bersih Piawai Seunit: RM 2.82
+- Margin Untung Piawai: 37.6%
+
+2. PRESTASI SEBENAR BULANAN
+- Jumlah Unit Dijual Sebenar: 2800 mangkuk
+- Purata Harga Jualan Sebenar: RM 7.50
+- Jumlah Hasil Jualan Sebenar: RM 21000.00
+- Jumlah Kos Bahan Mentah Sebenar: RM 8033.80
+- Jumlah Kos Buruh Sebenar: RM 2500.00
+- Jumlah Kos Overhead Sebenar: RM 3780.00
+- Jumlah Perbelanjaan Sebenar: RM 14313.80
+- UNTUNG BERSIH SEBENAR: RM 6686.20
+- Margin Untung Bersih Sebenar: 31.8%
+
+3. RINGKASAN VARIANS KOS
+- Varians Bahan Mentah: RM -613.80 (Unfavorable)
+- Varians Buruh Langsung: RM -260.00 (Unfavorable)
+- Varians Overhead Pembuatan: RM -326.67 (Unfavorable)
+- Varians Harga Jualan: RM 0.00 (Favorable)
+- JUMLAH BESAR VARIANS BULANAN: RM -1200.47 (Unfavorable (Lebih Kos))
+
+4. TITIK PULANG MODAL (BEP)
+- Kos Tetap Bulanan: RM 2500.00
+- Margin Sumbangan Seunit: RM 3.65
+- Nisbah Margin Sumbangan: 48.7%
+- BEP (Unit): 685 mangkuk sebulan
+- BEP (Nilai RM): RM 5136.99 sebulan
+- Sasaran Jualan Bulanan: 3000 mangkuk
+- Margin Keselamatan (Margin of Safety): 2315 mangkuk (77.2%)
+
+==================================================
+Dihasilkan secara automatik oleh Aplikasi Sistem Kos Mee Celup
